@@ -1,0 +1,29 @@
+{
+  "name": "ngx-markdown-pages",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json"
+  },
+  "peerDependencies": {
+    "@angular/common": "^19.2.0",
+    "@angular/core": "^19.2.0",
+    "@angular/router": "^19.2.0",
+    "ngx-markdown": "^19.0.0",
+    "marked": "^15.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/common": "^19.2.0",
+    "@angular/compiler": "^19.2.0",
+    "@angular/compiler-cli": "^19.2.0",
+    "@angular/core": "^19.2.0",
+    "@angular/router": "^19.2.0",
+    "ng-packagr": "^19.2.0",
+    "typescript": "~5.7.0",
+    "ngx-markdown": "^19.0.0",
+    "marked": "^15.0.0"
+  },
+  "sideEffects": false
+}
