@@ -1,6 +1,17 @@
 {
   "name": "ngx-markdown-pages",
-  "version": "0.0.1",
+  "version": "0.0.2",
+  "description": "An Angular library for rendering markdown files as routable pages.",
+  "author": {
+    "name": "James Andrews"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jamesmandrews/ngx-markdown-pages.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jamesmandrews/ngx-markdown-pages/issues"
+  },
   "scripts": {
     "build": "ng-packagr -p ng-package.json"
   },

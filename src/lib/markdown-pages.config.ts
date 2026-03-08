@@ -1,4 +1,4 @@
-import { InjectionToken, Provider } from '@angular/core';
+import { InjectionToken, Provider, Type } from '@angular/core';
 import { provideMarkdown, MARKED_OPTIONS } from 'ngx-markdown';
 import { Renderer } from 'marked';
 
@@ -9,6 +9,8 @@ export interface MarkdownPageConfig {
 
 export interface MarkdownPagesOptions {
   clipboard?: boolean;
+  headerComponent?: Type<unknown>;
+  footerComponent?: Type<unknown>;
 }
 
 export const MARKDOWN_PAGES_OPTIONS = new InjectionToken<MarkdownPagesOptions>(

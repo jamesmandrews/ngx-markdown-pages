@@ -22,10 +22,26 @@ bootstrapApplication(AppComponent, {
 });
 ```
 
-To enable the clipboard copy button on code blocks:
+## Options
+
+`provideMarkdownPages()` accepts a `MarkdownPagesOptions` object:
+
+| Option | Type | Description |
+|---|---|---|
+| `clipboard` | `boolean` | Enable the clipboard copy button on code blocks |
+| `headerComponent` | `Type<unknown>` | A standalone component rendered above the markdown content on every page |
+| `footerComponent` | `Type<unknown>` | A standalone component rendered below the markdown content on every page |
 
 ```typescript
-provideMarkdownPages({ clipboard: true })
+import { provideMarkdownPages } from 'ngx-markdown-pages';
+import { SiteHeaderComponent } from './site-header.component';
+import { SiteFooterComponent } from './site-footer.component';
+
+provideMarkdownPages({
+  clipboard: true,
+  headerComponent: SiteHeaderComponent,
+  footerComponent: SiteFooterComponent,
+})
 ```
 
 ## Routing
